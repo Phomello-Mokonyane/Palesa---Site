@@ -1,0 +1,153 @@
+/* for palesa — by mello */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  background: #08040F;
+  color: #fff;
+  font-family: 'Space Grotesk', sans-serif;
+  overflow-x: hidden;
+}
+
+h1, h2, h3 {
+  font-family: 'DM Serif Display', serif;
+  font-weight: 400;
+  line-height: 0.95;
+}
+
+.hand {
+  font-family: 'Caveat', cursive;
+  color: #C4B5FD;
+  font-size: 1.4rem;
+  transform: rotate(-2deg);
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 0.7rem;
+  color: #A855F7;
+  margin-bottom: 16px;
+}
+
+.purple { color: #A855F7; font-style: italic; }
+
+/* sections */
+section { padding: 70px 22px; max-width: 620px; margin: 0 auto; position: relative; }
+h2 { font-size: 3rem; margin-bottom: 28px; }
+
+/* hero */
+.hero { padding-top: 90px; min-height: 92vh; }
+.hero h1 { font-size: 4.2rem; margin: 14px 0 20px; }
+.hero-sub { color: #EDE9FE; line-height: 1.6; max-width: 420px; margin-bottom: 16px; }
+.note-top { margin-bottom: 8px; }
+.doodle { position: absolute; right: 26px; top: 180px; font-size: 3rem; color: #A855F7; transform: rotate(12deg); }
+.tape { position: absolute; width: 90px; height: 26px; background: rgba(168,85,247,.35); transform: rotate(-8deg); }
+.tape-1 { top: 28px; left: 30px; }
+
+/* buttons */
+.btn {
+  display: inline-block;
+  background: #A855F7;
+  color: #fff;
+  padding: 14px 26px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 700;
+  margin-top: 18px;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 1rem;
+}
+.btn:active { transform: scale(0.97); }
+.big-btn { font-size: 1.2rem; padding: 18px 34px; }
+
+/* cards — a bit wonky on purpose */
+.card {
+  background: #150826;
+  border: 1px solid #7C3AED;
+  padding: 24px;
+  margin: 18px 0;
+  border-radius: 6px;
+}
+.card-1 { transform: rotate(-1.5deg); }
+.card-2 { transform: rotate(1.2deg); margin-left: 18px; }
+.card-3 { transform: rotate(-0.8deg); background: #A855F7; color: #fff; border: none; }
+.card-3 .hand { color: #fff; }
+.num { font-size: 0.8rem; letter-spacing: 2px; opacity: .7; }
+.card h3 { font-size: 1.7rem; margin: 8px 0 10px; }
+.card p { line-height: 1.6; color: #EDE9FE; margin-bottom: 8px; }
+.big-text { font-family: 'DM Serif Display', serif; font-size: 1.8rem !important; line-height: 1.1; }
+.days { font-weight: 700; margin-top: 14px; }
+
+/* notes */
+.things h2 { margin-bottom: 30px; }
+.note {
+  background: #fff;
+  color: #08040F;
+  padding: 22px;
+  margin: 16px 0;
+  border-radius: 4px;
+  line-height: 1.6;
+}
+.note-1 { transform: rotate(-2deg); }
+.note-2 { transform: rotate(1.5deg); margin-left: 14px; background: #E9D5FF; }
+.note-3 { transform: rotate(-1deg); }
+.note .hand { color: #7C3AED; margin-top: 8px; }
+
+/* letter */
+.letter-paper {
+  background: #fff;
+  color: #08040F;
+  padding: 28px 24px;
+  transform: rotate(0.8deg);
+  border-radius: 4px;
+}
+.letter-paper p { line-height: 1.7; margin-bottom: 14px; }
+.sign { font-family: 'Caveat', cursive; font-size: 2rem; margin-top: 10px !important; }
+.letter-paper .hand { color: #7C3AED; }
+
+/* date */
+.huge { font-size: 3.4rem; color: #fff; }
+.date-sec p { line-height: 1.6; color: #EDE9FE; }
+.voice {
+  margin-top: 22px;
+  background: #150826;
+  border: 1px solid #7C3AED;
+  padding: 14px 16px;
+  border-radius: 999px;
+  display: flex; align-items: center; gap: 12px;
+}
+.play { background: #A855F7; width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; flex-shrink: 0; }
+.bars { display: flex; gap: 3px; align-items: center; }
+.bars i { display: block; width: 3px; background: #C4B5FD; height: 10px; border-radius: 2px; }
+.bars i:nth-child(2) { height: 18px; } .bars i:nth-child(4) { height: 22px; } .bars i:nth-child(6) { height: 14px; }
+.time { font-size: 0.8rem; color: #EDE9FE; }
+
+/* final */
+.final { text-align: center; padding-bottom: 90px; }
+.final h2 { font-size: 3.2rem; }
+.final p { line-height: 1.6; color: #EDE9FE; }
+.center { text-align: center; }
+.hidden { display: none; }
+.always { font-family: 'DM Serif Display', serif; font-size: 2.4rem; color: #fff; margin-top: 20px; line-height: 1.1; }
+.always span { font-family: 'Caveat', cursive; font-size: 1.4rem; color: #C4B5FD; }
+.footer-hand { font-family: 'Caveat', cursive; color: #C4B5FD; font-size: 1.4rem; margin-top: 50px; transform: rotate(-1deg); }
+
+/* sparkles */
+.sparkles span {
+  position: fixed;
+  width: 6px; height: 6px;
+  background: #A855F7;
+  border-radius: 50%;
+  opacity: .7;
+  pointer-events: none;
+  animation: float 6s ease-in-out infinite;
+}
+@keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-18px); } }
+
+@media (max-width: 420px) {
+  .hero h1 { font-size: 3.6rem; }
+  h2 { font-size: 2.6rem; }
+  .huge { font-size: 2.8rem; }
+}
